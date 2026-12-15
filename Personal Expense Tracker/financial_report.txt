@@ -1,0 +1,9 @@
+========== FINANCIAL REPORT ==========
+Monthly Budget : 5000.00
+Total Spent    : 400.00
+Remaining      : 4600.00
+Status         : Within budget
+
+Spending by Category:
+  - 800: 400.00
+======================================
