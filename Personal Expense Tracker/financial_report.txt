@@ -1,0 +1,9 @@
+FINANCIAL REPORT
+--------------------
+Monthly Budget: 9000.0
+Total Expenses: 5500.0
+Tax Amount (5%): 275.0
+Remaining Budget: 3500.0
+
+Category Expenses:
+food: 5500.0
